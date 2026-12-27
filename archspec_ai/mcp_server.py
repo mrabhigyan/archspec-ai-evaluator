@@ -92,7 +92,11 @@ def handle_jsonrpc_request(req: dict[str, Any]) -> dict[str, Any] | None:
             "result": {
                 "protocolVersion": "2024-11-05",
                 "capabilities": {"tools": {}},
-                "serverInfo": {"name": "archspec-ai-evaluator", "version": __version__},
+                "serverInfo": {
+                    "name": "archspec-ai-evaluator",
+                    "version": __version__,
+                    "author": "Abhigyan Kumar Singh",
+                },
             },
         }
 

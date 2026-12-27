@@ -68,7 +68,7 @@ def reconstruct_executive_deliverables(
     write_docx_spec(
         out_docx,
         title="RFC-2026-04: Zero-Downtime Billing Monolith to Ledger v2 Migration",
-        subtitle="Enterprise Architecture Specification, Strangler-Fig Rollout & Automated Rollback SLOs",
+        subtitle="Principal Architect: Abhigyan Kumar Singh (Indratos) | Strangler-Fig Rollout & Automated Rollback SLOs",
         sections=[
             (
                 "1. Executive Summary & Financial Scope",
@@ -179,7 +179,7 @@ def reconstruct_executive_deliverables(
         out_pptx,
         [
             {
-                "eyebrow": "EXECUTIVE DECISION BRIEF  |  ENTERPRISE BILLING ARCHITECTURE",
+                "eyebrow": "EXECUTIVE DECISION BRIEF  |  PRINCIPAL ARCHITECT: ABHIGYAN KUMAR SINGH (INDRATOS)",
                 "title": "Strangler-Fig Ledger Migration Saves $1,422,000 Over 3 Years With Zero Downtime",
                 "kpis": [
                     ("$1,422,000", "Verified 3-Year Cumulative TCO Savings (59.5% Annual Cut)"),
@@ -318,6 +318,7 @@ def reconstruct_executive_deliverables(
     md_lines = [
         "# Executive Deliverable Reconstruction & Conscious-Preservation Log",
         "",
+        "- **Author & Principal Architect:** **Abhigyan Kumar Singh** ([Indratos](https://indratos.com) · `github.com/mrabhigyan`)",
         f"- **Baseline AI Draft Bundle Score:** `{before.bundle_score} / 100` (Cross-Artifact Consistency: `{before.cross_artifact_consistency_score}%`)",
         f"- **Reconstructed Executive Bundle Score:** `{after.bundle_score} / 100` (Cross-Artifact Consistency: `{after.cross_artifact_consistency_score}%`)",
         f"- **Net Quality Gain:** `+{res.score_delta} points`",

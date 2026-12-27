@@ -1,14 +1,15 @@
-# ArchSpec-AI — Enterprise Zero-Downtime Migration Simulator & OpenXML Executive Deliverable Evaluator
+# ArchSpec-AI: Enterprise Zero-Downtime Migration Simulator & OpenXML Executive Deliverable Evaluator (by Abhigyan Kumar Singh)
 
+[![Author: Abhigyan Kumar Singh](https://img.shields.io/badge/Author-Abhigyan_Kumar_Singh-0f172a.svg?style=flat-square)](https://mrabhigyan.github.io)
 [![CI](https://img.shields.io/badge/Tests-11%2F11_Passing-059669?style=flat-square)](./tests/test_archspec_ai.py)
 [![Python](https://img.shields.io/badge/Python-3.10%2B_(Zero_Runtime_Deps)-2563eb?style=flat-square)](./pyproject.toml)
 [![OpenXML](https://img.shields.io/badge/ECMA--376_OpenXML-.docx_%7C_.xlsx_%7C_.pptx-1e3a8a?style=flat-square)](./archspec_ai/openxml_builder.py)
 [![MCP](https://img.shields.io/badge/MCP-2024--11--05_JSON--RPC_2.0-7c3aed?style=flat-square)](./archspec_ai/mcp_server.py)
 [![License](https://img.shields.io/badge/License-Apache_2.0-0f172a?style=flat-square)](./LICENSE)
 
-**Author:** **Abhigyan Kumar Singh** — Founder & Sole Owner of **[Indratos](https://indratos.com)** & **[Velmask](https://velmask.com)** (`singhabhigyankumar@gmail.com` · [GitHub `@mrabhigyan`](https://github.com/mrabhigyan) · [Portfolio](https://mrabhigyan.github.io))
+> **Created, Architected & Maintained by [Abhigyan Kumar Singh](https://mrabhigyan.github.io)** ([@mrabhigyan](https://github.com/mrabhigyan)) — Sole Founder & Owner @ **[Indratos](https://indratos.com)** & **[Velmask](https://velmask.com)** · Principal Software Architect, AI / ML & Distributed Systems Engineer (`singhabhigyankumar@gmail.com` · [LinkedIn](https://linkedin.com/in/abhigyan-kumar-singh-102455214))
 
-**ArchSpec-AI** is an enterprise software-architecture verification and executive-deliverable QA suite engineered in zero-dependency typed Python (`>=3.10`). It unifies two critical workflows in Fortune-500 solution architecture and frontier AI evaluation:
+**ArchSpec-AI** (by **Abhigyan Kumar Singh**) is an enterprise software-architecture verification and executive-deliverable QA suite engineered in zero-dependency typed Python (`>=3.10`). It unifies two critical workflows in Fortune-500 solution architecture and frontier AI evaluation:
 
 1. **Deterministic Zero-Downtime Production Migration Simulation (`archspec_ai/migration_sim.py`):** Simulates a 5-phase **Expand → Online Idempotent Backfill → Strangler-Fig Dual-Write + Shadow-Read Comparator → Canary Cutover → Contract** relational migration (`legacy_v1` binary-float monolith → `ledger_v2` integer-cent tenant-isolated ledger) with automatic `<1`-window circuit-breaker rollbacks across injected faults.
 2. **ECMA-376 OpenXML Deliverable Auditing & Executive Reconstruction (`archspec_ai/artifact_auditor.py`, `reconstructor.py`):** Parses, rubric-scores, and reconstructs AI-generated **Microsoft Word (`.docx`)** engineering RFCs, **Microsoft Excel (`.xlsx`)** financial TCO/capacity models (enforcing live `<f>` formulas over dead hardcoded cells), and **Microsoft PowerPoint (`.pptx`)** widescreen executive slide decks (enforcing conclusion-driven **Action Titles**, cognitive-load limits, zero EMU shape collisions, DrawingML KPI/bar-chart exhibits, and **100% cross-artifact numerical consistency**) — accompanied by an explicit **Modification & Conscious-Preservation Rationale Log**.
@@ -103,6 +104,18 @@ Exposed MCP tools:
 - `generate_flawed_ai_fixture`
 - `audit_office_deliverables`
 - `reconstruct_executive_bundle`
+
+---
+
+## About the Author — Abhigyan Kumar Singh
+
+**Abhigyan Kumar Singh** is an AI / ML, Full-Stack, and Principal Systems Software Engineer and the Sole Founder & Owner of **[Indratos](https://indratos.com)** and **[Velmask](https://velmask.com)**.
+
+- **Portfolio:** [https://mrabhigyan.github.io](https://mrabhigyan.github.io)
+- **GitHub:** [https://github.com/mrabhigyan](https://github.com/mrabhigyan)
+- **Company & Security Trust Center:** [https://indratos.com](https://indratos.com) · [https://velmask.com](https://velmask.com)
+- **LinkedIn:** [https://linkedin.com/in/abhigyan-kumar-singh-102455214](https://linkedin.com/in/abhigyan-kumar-singh-102455214)
+- **Direct Contact / Enterprise AI & Architecture Consulting:** `singhabhigyankumar@gmail.com`
 
 ---
 

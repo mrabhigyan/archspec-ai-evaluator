@@ -45,9 +45,9 @@ DASHBOARD_HTML = """<!DOCTYPE html>
 <body>
 <div class="wrap">
   <div class="hero">
-    <div class="tag">ArchSpec-AI v0.2.0 &middot; Indratos Enterprise Architecture &amp; Deliverable QA</div>
+    <div class="tag">ArchSpec-AI v0.2.0 &middot; Created by Abhigyan Kumar Singh (Founder, Indratos &amp; Velmask)</div>
     <h1>Zero-Downtime Strangler-Fig Migration &amp; OpenXML Deliverable Reconstructor</h1>
-    <div class="sub">Audits &amp; rebuilds AI-generated Word (.docx), Excel (.xlsx), and PowerPoint (.pptx) deliverables grounded in live dual-write simulation telemetry.</div>
+    <div class="sub">Engineered by <strong>Abhigyan Kumar Singh</strong> &mdash; Audits &amp; rebuilds AI-generated Word (.docx), Excel (.xlsx), and PowerPoint (.pptx) deliverables grounded in live dual-write simulation telemetry.</div>
   </div>
   <div class="controls">
     <select id="faultSel">

@@ -18,6 +18,7 @@ from archspec_ai.reconstructor import reconstruct_executive_deliverables
 def _run_demo(out_root: Path) -> int:
     print("=" * 84)
     print(" ARCHSPEC-AI v0.2.0 | ENTERPRISE MIGRATION & EXECUTIVE DELIVERABLE QA BENCHMARK")
+    print(" Created & Engineered by Abhigyan Kumar Singh (Founder, Indratos & Velmask)")
     print("=" * 84)
 
     # 1. Clean Zero-Downtime Migration Simulation

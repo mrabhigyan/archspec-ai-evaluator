@@ -1,5 +1,6 @@
 # Executive Deliverable Reconstruction & Conscious-Preservation Log
 
+- **Author & Principal Architect:** **Abhigyan Kumar Singh** ([Indratos](https://indratos.com) · `github.com/mrabhigyan`)
 - **Baseline AI Draft Bundle Score:** `22.1 / 100` (Cross-Artifact Consistency: `0.0%`)
 - **Reconstructed Executive Bundle Score:** `100.0 / 100` (Cross-Artifact Consistency: `100.0%`)
 - **Net Quality Gain:** `+77.9 points`
